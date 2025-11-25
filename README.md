@@ -1,0 +1,1 @@
+# Expert-Generative-AI-and-Agentic-AI-developer-Nov-2025
